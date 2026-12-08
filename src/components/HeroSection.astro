@@ -14,10 +14,10 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 <section class={sectionStyles} data-header-color={`light-white`}>
 
     <!-- Fondo del home -->
-  <div
+  <!-- <div
     class="absolute inset-0 z-0 bg-no-repeat bg-cover bg-center pointer-events-none"
     style="background-image: url('/hero-bg.png');"
-    aria-hidden="true"></div>
+    aria-hidden="true"></div>-->
 
   <!-- Desktop Layout -->
   <div class="flex flex-col xl:mt-6">
@@ -32,7 +32,11 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
      <!-- Lado Derecho: Textos -->
 <div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8">
-
+<div class="bg-[#204356] rounded-full px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
+    <p class="text-white font-bold italic leading-[114.9%] tracking-normal text-center whitespace-nowrap"
+     style="font-size: clamp(18px, 2.5vw, 36px);">
+    VII FORO 2027</p>
+</div>
   <!-- Lado Derecho: Textos -->
 <div class="flex flex-col w-full md:w-[50vw] items-start max-w-full md:max-w-[50vw] space-y-4 mb-5 h-full px-8">
 
@@ -102,8 +106,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
   <!-- Subtítulo verde en cursiva -->
   <h3 class="text-green-600 font-medium italic text-xl leading-snug text-justify">
-    <span>“UNA SOLA SALUD” ANTE LA</span><br/>
-    <span>RESISTENCIA ANTIMICROBIANA</span>
+    <span>“Una sola salud” Ante la resistencia Antimicrobiana</span>
   </h3>
 
   <!-- FONDO DEGRADADO "EVENTO GRATUITO" -->
@@ -116,7 +119,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
   <!-- Fecha del foro  -->
   <p class="text-3xl font-black text-blue-text tracking-wide text-justify">
-    27 Y 28 DE AGOSTO, 2026
+    17 Y 18 DE JUNIO, 2027
   </p>
 
   <!-- Sede + línea ondulada decorativa -->
@@ -237,7 +240,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
   <!-- Fecha mobile -->
   <p class="text-blue-text mt-3 text-3xl font-bold">
-    27 Y 28 DE AGOSTO, 2026
+    17 Y 18 DE JUNIO, 2027
   </p>
 
   <!-- SEDE Mobile-->
@@ -285,7 +288,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
    <!-- Botón de Registro -->
     <div class="flex flex-col items-center mt-4 gap-2">
-    <a 
+    <!--<a 
     href="https://luma.com/event/evt-DdurH0Y2SBFgFcz" 
     class="luma-checkout--button" 
     data-luma-action="checkout" 
@@ -320,7 +323,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
     "
   >
       REGISTRO
-    </a>
+    </a>-->
 </div>
 </div>
 <!-- END Mobile Layout -->
