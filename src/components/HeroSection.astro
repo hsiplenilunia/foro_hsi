@@ -14,10 +14,10 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 <section class={sectionStyles} data-header-color={`light-white`}>
 
     <!-- Fondo del home -->
-  <div
+  <!-- <div
     class="absolute inset-0 z-0 bg-no-repeat bg-cover bg-center pointer-events-none"
     style="background-image: url('/hero-bg.png');"
-    aria-hidden="true"></div>
+    aria-hidden="true"></div>-->
 
   <!-- Desktop Layout -->
   <div class="flex flex-col xl:mt-6">
@@ -32,78 +32,31 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
      <!-- Lado Derecho: Textos -->
 <div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8">
-
+<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
+    <p class="text-white font-bold leading-[114.9%] tracking-normal text-center whitespace-nowrap"
+     style="font-size: clamp(18px, 2.5vw, 36px);">
+    VII FORO 2027</p>
+</div>
   <!-- Lado Derecho: Textos -->
 <div class="flex flex-col w-full md:w-[50vw] items-start max-w-full md:max-w-[50vw] space-y-4 mb-5 h-full px-8">
 
   <!-- Contenedor para Logo + Botón (Fila en Desktop) -->
   <div class="flex flex-col md:flex-row md:items-center justify-start w-full gap-6 md:gap-20">
-    <!-- VI Foro 2026 -->
-    <Image
-      src={VIForoHsi}
-      alt="VI Foro"
-      class="h-auto w-40 md:w-46"
-      width={182}
-      height={164}
-      loading="lazy"
-      decoding="async"
-      format="svg"
-      quality={80}
-    />
-
-    <!-- Botón de Registro -->
-
-<!-- <a 
-  href="https://luma.com/event/evt-DdurH0Y2SBFgFcz" 
-  class="luma-checkout--button" 
-  data-luma-action="checkout"
-  data-luma-event-id="evt-DdurH0Y2SBFgFcz"
-  style="
-    background: #00B0E4; 
-    color: #fff; 
-    display: flex; 
-    align-items: center; 
-    justify-content: center; 
-    width: 250px; 
-    height: 46px;
-    border-radius: 32px; 
-    text-transform: uppercase; 
-    text-decoration: none; 
-    font-weight: 400; 
-    font-size: 16px; 
-    letter-spacing: 0.05em; 
-    text-align: center; 
-    white-space: nowrap;
-    transition: transform 0.2s ease;
-  "
-   onmouseover="
-      this.style.background='#25A64B'; 
-      this.style.fontWeight='900'; 
-      this.style.transform='scale(1.03)';
-    "
-    onmouseout="
-      this.style.background='#00B0E4'; 
-      this.style.fontWeight='400'; 
-      this.style.transform='scale(1)';
-    "
->
-  REGISTRO
-</a>-->
-
+    <!-- VII Foro 2027 -->
+  
   </div>
 
 </div>
 
-<div class="bg-[#204356] rounded-full px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
-    <p class="text-white font-bold italic leading-[114.9%] tracking-normal text-center whitespace-nowrap"
+<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
+    <p class="text-blue-text font-bold leading-[114.9%] tracking-normal text-center whitespace-nowrap"
      style="font-size: clamp(18px, 2.5vw, 36px);">
     El desafío de las Infecciones</p>
 </div>
 
   <!-- Subtítulo verde en cursiva -->
   <h3 class="text-green-600 font-medium italic text-xl leading-snug text-justify">
-    <span>“UNA SOLA SALUD” ANTE LA</span><br/>
-    <span>RESISTENCIA ANTIMICROBIANA</span>
+    <span>“Una sola salud” Ante la resistencia Antimicrobiana</span>
   </h3>
 
   <!-- FONDO DEGRADADO "EVENTO GRATUITO" -->
@@ -116,7 +69,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
   <!-- Fecha del foro  -->
   <p class="text-3xl font-black text-blue-text tracking-wide text-justify">
-    27 Y 28 DE AGOSTO, 2026
+    17 Y 18 DE JUNIO, 2027
   </p>
 
   <!-- Sede + línea ondulada decorativa -->
@@ -187,18 +140,8 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
 <div class="lg:hidden flex flex-col items-center text-center px-6 pt-32 z-30 relative h-full">
 
-  <!-- VI Foro 2026 mobile -->
-  <Image
-    src={VIForoHsi}
-    alt="VI Foro"
-    class="w-[140px] h-auto"
-    width={182}
-    height={164}
-    loading="lazy"
-    decoding="async"
-    format="svg"
-    quality={90}
-  />
+  <!-- VII Foro 2027 mobile -->
+
 
   <!-- EVENTO GRATUITO -->
   <div class="mt-3 mb-2">
@@ -221,9 +164,9 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 />
 
   <!-- Badge ancho completo y texto escalable -->
-  <div class="bg-[#204356] rounded-full px-6 py-3 w-full flex items-center justify-center">
+  <div class="px-6 py-3 w-full flex items-center justify-center">
     <p
-      class="text-white font-bold italic leading-snug tracking-normal text-center"
+      class="text-blue-text font-bold leading-snug tracking-normal text-center"
       style="font-size: clamp(16px, 5.1vw, 36px);">
       El desafío de las Infecciones
     </p>
@@ -231,13 +174,12 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
   <!-- Subtítulo Mobile -->
   <h3 class="text-green-600 mt-3 font-medium italic text-lg leading-snug text-center">
-    <span>"UNA SOLA SALUD" ANTE LA</span><br />
-    <span>RESISTENCIA ANTIMICROBIANA</span>
+    <span>“Una sola salud” Ante la resistencia Antimicrobiana</span><br />
   </h3>
 
   <!-- Fecha mobile -->
   <p class="text-blue-text mt-3 text-3xl font-bold">
-    27 Y 28 DE AGOSTO, 2026
+    17 Y 18 DE JUNIO, 2027
   </p>
 
   <!-- SEDE Mobile-->
@@ -285,7 +227,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
    <!-- Botón de Registro -->
     <div class="flex flex-col items-center mt-4 gap-2">
-    <a 
+    <!--<a 
     href="https://luma.com/event/evt-DdurH0Y2SBFgFcz" 
     class="luma-checkout--button" 
     data-luma-action="checkout" 
@@ -320,7 +262,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
     "
   >
       REGISTRO
-    </a>
+    </a>-->
 </div>
 </div>
 <!-- END Mobile Layout -->
