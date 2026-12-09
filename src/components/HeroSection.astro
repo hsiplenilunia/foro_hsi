@@ -24,14 +24,6 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
     <div class="hidden lg:flex flex-row justify-between items-start grow px-0 pl-[5%] pr-[5%] pt-32 z-30 relative min-h-[500px]">
 
      <!-- LEFT: Slider + Logo -->
-<div class="flex-1 h-full flex flex-col items-start gap-2">
-  <HeroSlider client:idle />
-
-</div>
-<!-- fin de lado izquierdo -->
-
-     <!-- Lado Derecho: Textos -->
-<div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8">
 <div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
     <p class="px-8 py-1 bg-[#48CEF5] rounded-full text-white font-bold leading-[114.9%] tracking-normal text-center whitespace-nowrap"
      style="font-size: clamp(18px, 2.5vw, 36px);">
@@ -113,6 +105,15 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
   <!-- Logo CNSP -->
 
   
+</div>
+
+
+<!-- fin de lado izquierdo -->
+
+     <!-- Lado Derecho: Textos -->
+<div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8">
+<div class="flex-1 h-full flex flex-col items-start gap-2">
+  <HeroSlider client:idle />
 </div>
 <!-- Termina Lado derecho -->
 </div>
