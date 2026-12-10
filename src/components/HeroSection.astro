@@ -13,121 +13,84 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
 <section class={sectionStyles} data-header-color={`light-white`}>
 
-    <!-- Fondo del home -->
-  <!-- <div
-    class="absolute inset-0 z-0 bg-no-repeat bg-cover bg-center pointer-events-none"
-    style="background-image: url('/hero-bg.png');"
-    aria-hidden="true"></div>-->
-
   <!-- Desktop Layout -->
-  <div class="flex flex-col xl:mt-6">
-    <div class="hidden lg:flex flex-row justify-between items-start grow px-0 pl-[5%] pr-[5%] pt-32 z-30 relative min-h-[500px]">
+  <div class="hidden lg:grid lg:min-h-screen lg:grid-cols-2 lg:items-center lg:gap-6 lg:px-[5.5%] lg:pt-8">
+    <div class="flex w-full max-w-[700px] flex-col items-start text-left">
+      <p
+        class="w-full max-w-[425px] rounded-full bg-[#48CEF5] px-8 py-1 text-center font-bold leading-[1.15] tracking-normal text-white whitespace-nowrap"
+        style="font-size: clamp(18px, 2.5vw, 36px);"
+      >
+        VII FORO 2027
+      </p>
 
-     <!-- LEFT: Slider + Logo -->
-<div class="flex-1 h-full flex flex-col items-start gap-2">
-  <HeroSlider client:idle />
+      <h1 class="mt-3 text-blue-text font-extrabold leading-[0.98] tracking-normal">
+        <span class="block whitespace-nowrap" style="font-size: clamp(44px, 5.4vw, 84px);">
+          El desafío
+        </span>
+        <span class="flex items-end gap-3 whitespace-nowrap" style="font-size: clamp(44px, 5.4vw, 84px);">
+          <span class="pb-[0.08em]" style="font-size: 0.5em;">de las</span>
+          <span>Infecciones</span>
+        </span>
+      </h1>
 
-</div>
-<!-- fin de lado izquierdo -->
+      <p
+        class="mt-3 text-green-600 font-semibold leading-snug"
+        style="font-size: clamp(18px, 1.6vw, 24px);"
+      >
+        “Una sola salud” Ante la Resistencia Antimicrobiana
+      </p>
 
-     <!-- Lado Derecho: Textos -->
-<div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8">
-<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
-    <p class="px-8 py-1 bg-[#48CEF5] rounded-full text-white font-bold leading-[114.9%] tracking-normal text-center whitespace-nowrap"
-     style="font-size: clamp(18px, 2.5vw, 36px);">
-    VII FORO 2027</p>
-</div>
-  <!-- Lado Derecho: Textos -->
-<div class="flex flex-col w-full md:w-[50vw] items-start max-w-full md:max-w-[50vw] space-y-4 mb-5 h-full px-8">
+      <p
+        class="mt-3 text-blue-text font-black tracking-wide"
+        style="font-size: clamp(22px, 2.1vw, 32px);"
+      >
+        17 Y 18 DE JUNIO, 2027
+      </p>
 
-  <!-- Contenedor para Logo + Botón (Fila en Desktop) -->
-  <div class="flex flex-col md:flex-row md:items-center justify-start w-full gap-6 md:gap-20">
-    <!-- VII Foro 2027 -->
-  
+      <p
+        class="mt-1 text-blue-text font-extrabold"
+        style="font-size: clamp(22px, 2.3vw, 36px);"
+      >
+        Auditorio Médica Sur
+      </p>
+
+      <div class="mt-3 flex items-center gap-4">
+        <Image
+          src={msLogoMedicaSur}
+          alt="Médica Sur"
+          class="h-12 w-auto"
+          width={224.6}
+          height={52}
+          loading="lazy"
+          format="svg"
+          quality={80}
+        />
+        <div class="h-14 w-px bg-gray-400"></div>
+        <p class="max-w-[280px] text-left text-base font-bold italic leading-snug text-blue-text">
+          Institución sede comprometida<br />con el combate a las infecciones
+        </p>
+      </div>
+
+      <span
+        class="mt-6 rounded-full bg-green-hsi px-8 py-2 text-center font-bold tracking-normal text-white shadow whitespace-nowrap"
+        style="font-size: clamp(16px, 1.2vw, 18px);"
+      >
+        Registro Próximamente
+      </span>
+    </div>
+
+    <div class="flex w-full items-center justify-center">
+      <HeroSlider client:idle />
+    </div>
   </div>
-
-</div>
-
-<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
-    <h3 class="text-blue-text font-extrabold leading-[114.9%] tracking-normal text-justify whitespace-nowrap"
-     style="font-size: clamp(18px, 2.5vw, 36px);">
-    <span>El desafío </span><br/><span>de las Infecciones</span></h3>
-</div>
-
-  <!-- Subtítulo verde en cursiva -->
-  <h3 class="text-green-600 font-medium text-xl leading-snug text-justify">
-    <span>“Una sola salud” Ante la resistencia Antimicrobiana</span>
-  </h3>
-
-  <!-- FONDO DEGRADADO "EVENTO GRATUITO" -->
-  <!-- <div class="text-justify">
-  <span class="px-6 py-2 rounded-[5px] text-white font-bold tracking-widest shadow bg-gradient-hsi whitespace-nowrap"
-        style="font-size: clamp(12px, 1.2vw, 18px);">
-    EVENTO GRATUITO
-  </span>
-  </div>-->
-
-  <!-- Fecha del foro  -->
-  <p class="text-3xl font-black text-blue-text tracking-wide text-justify">
-    17 Y 18 DE JUNIO, 2027
-  </p>
-
-  <!-- Sede + línea ondulada decorativa -->
-  <div class="flex flex-col items-justify w-full">
-    <p class="text-hsi-blue text-2xl font-bold tracking-widest text-justify text-blue-text">
-      <strong class="font-extrabold">Auditorio Médica Sur</strong>
-    </p>
-    <br>
-   <img src="/wave-line.svg" alt="" class="w-[142px] md:w-[350px]" aria-hidden="true" />
-  </div>
-
-  <!-- MédicaSur logo + texto institucional -->
-  <div class="flex items-center gap-2 mt-[14px]">
-    <Image
-      src={msLogoMedicaSur}
-      alt="Médica Sur"
-      class="h-12 w-auto"
-      width={224.6}
-      height={52}
-      loading="lazy"
-      format="svg"
-      quality={80}
-    />
-    <!-- Separador vertical -->
-    <div class="w-px h-14 bg-gray-400"></div>
-    <!-- Texto institucional -->
-    <p class="font-bold text-blue-text italic text-base leading-snug text-justify max-w-[280px]">
-      Institución sede comprometida<br/>con el combate a las infecciones
-    </p>
-  </div>
-
-<!--Aval Acaemico, degradado + logo -->
-<div class="flex flex-row items-center gap-6 mt-6">
-  
-  <!-- Etiqueta Aval Académico -->
-   <span class="px-6 py-2 rounded-full text-white font-bold tracking-normal shadow bg-green-hsi whitespace-nowrap"
-        style="font-size: clamp(12px, 1.2vw, 18px);">
-    Registro Próximamente
-  </span>
-
-  <!-- Logo CNSP -->
-
-  
-</div>
-<!-- Termina Lado derecho -->
-</div>
-<!-- Fin lg:flex -->
-</div>
-<!-- Fin desktop layout -->
-
 
 
   <!-- Mobile Layout -->
-<div
+<!--<div
   class="absolute inset-0 z-0 bg-no-repeat bg-cover bg-center pointer-events-none"
   style="background-image: url('/bg_home_mobile.png');"
   aria-hidden="true">
-</div>
+</div>-->
 
 <div class="lg:hidden flex flex-col items-center text-center px-6 pt-32 z-30 relative h-full">
 <div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
@@ -212,44 +175,7 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
 
    <!-- Botón de Registro -->
-    <div class="flex flex-col items-center mt-4 gap-2">
-    <!--<a 
-    href="https://luma.com/event/evt-DdurH0Y2SBFgFcz" 
-    class="luma-checkout--button" 
-    data-luma-action="checkout" 
-    data-luma-event-id="evt-DdurH0Y2SBFgFcz"
-    style="
-      background: #00B0E4; 
-      color: #fff; 
-      display: flex; 
-      align-items: center; 
-      justify-content: center; 
-      width: 343px; 
-      height: 35px; 
-      border-radius: 32px; 
-      text-transform: uppercase; 
-      text-decoration: none; 
-      font-weight: 400; 
-      font-size: 16px; 
-      letter-spacing: 0.05em; 
-      text-align: center; 
-      white-space: nowrap;
-      transition: all 0.3s ease;
-    "
-    onmouseover="
-      this.style.background='#25A64B'; 
-      this.style.fontWeight='900'; 
-      this.style.transform='scale(1.03)';
-    "
-    onmouseout="
-      this.style.background='#00B0E4'; 
-      this.style.fontWeight='400'; 
-      this.style.transform='scale(1)';
-    "
-  >
-      REGISTRO
-    </a>-->
-</div>
+
 </div>
 <!-- END Mobile Layout -->
 </section>
