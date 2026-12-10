@@ -25,7 +25,8 @@ const HeroSlider: React.FC = () => {
     <div
       style={{
         width: '100%',
-        height: '811px',
+        maxWidth: '688px',
+        height: 'clamp(320px, calc(100vh - 120px), 811px)',
         position: 'relative',
         overflow: 'hidden',
       }}
@@ -36,7 +37,7 @@ const HeroSlider: React.FC = () => {
           src={src}
           alt={`Slider ${i + 1}`}
           style={{
-            width: '688px',
+            width: '100%',
             height: '100%',
             objectFit: 'contain',
             objectPosition: 'left center',
