@@ -14,10 +14,88 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 <section class={sectionStyles} data-header-color={`light-white`}>
 
   <!-- Desktop Layout -->
+   <div class="flex flex-col w-[50vw] items-left max-w-[50vw] space-y-4 mb-5 h-full px-8"></div>
 
-     <!-- Lado Derecho: Textos -->
+     <!-- Inicio Lado Izquierdo: textos, fecha, sede -->
+<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
+    
+  <!-- Lado Derecho: Textos -->
+<div class="flex flex-col w-full md:w-[50vw] items-start max-w-full md:max-w-[50vw] space-y-4 mb-5 h-full px-8">
+
+  <!-- Contenedor para Logo + Botón (Fila en Desktop) -->
+  <div class="flex flex-col md:flex-row md:items-center justify-start w-full gap-6 md:gap-20">
+    <!-- VII Foro 2027 -->
+  
+  </div>
+
+</div>
+
+<div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
+    <h3 class="text-blue-text font-extrabold leading-[114.9%] tracking-normal text-justify whitespace-nowrap"
+     style="font-size: clamp(18px, 2.5vw, 36px);">
+    <span>El desafío </span><br/><span>de las Infecciones</span></h3>
+</div>
+
+  <!-- Subtítulo verde en cursiva -->
+  <h3 class="text-green-600 font-medium text-xl leading-snug text-justify">
+    <span>“Una sola salud” Ante la resistencia Antimicrobiana</span>
+  </h3>
+
+
+  <!-- Fecha del foro  -->
+  <p class="text-3xl font-black text-blue-text tracking-wide text-justify">
+    17 Y 18 DE JUNIO, 2027
+  </p>
+
+  <!-- Sede + línea ondulada decorativa -->
+  <div class="flex flex-col items-justify w-full">
+    <p class="text-hsi-blue text-2xl font-bold tracking-widest text-justify text-blue-text">
+      <strong class="font-extrabold">Auditorio Médica Sur</strong>
+    </p>
+    <br>
+   <img src="/wave-line.svg" alt="" class="w-[142px] md:w-[350px]" aria-hidden="true" />
+  </div>
+
+  <!-- MédicaSur logo + texto institucional -->
+  <div class="flex items-center gap-2 mt-[14px]">
+    <Image
+      src={msLogoMedicaSur}
+      alt="Médica Sur"
+      class="h-12 w-auto"
+      width={224.6}
+      height={52}
+      loading="lazy"
+      format="svg"
+      quality={80}
+    />
+    <!-- Separador vertical -->
+    <div class="w-px h-14 bg-gray-400"></div>
+    <!-- Texto institucional -->
+    <p class="font-bold text-blue-text italic text-base leading-snug text-justify max-w-[280px]">
+      Institución sede comprometida<br/>con el combate a las infecciones
+    </p>
+  </div>
+
+<!--Aval Acaemico, degradado + logo -->
+<div class="flex flex-row items-center gap-6 mt-6">
+  
+  <!-- Etiqueta Aval Académico -->
+   <span class="px-6 py-2 rounded-full text-white font-bold tracking-normal shadow bg-green-hsi whitespace-nowrap"
+        style="font-size: clamp(12px, 1.2vw, 18px);">
+    Registro Próximamente
+  </span>
+
+  <!-- Logo CNSP -->
+
+  
+</div>
+
+
+<!-- fin de lado izquierdo -->
+
+     <!-- Inicio Lado Derecho Slider -->
 <div class="flex flex-col xl:mt-6">
-<div class="hidden lg:flex flex-row justify-between items-start grow px-0 pl-[5%] pr-[5%] pt-32 z-30 relative min-h-[500px]"></div>
+    <div class="hidden lg:flex flex-row justify-between items-start grow px-0 pl-[5%] pr-[5%] pt-32 z-30 relative min-h-[500px]"></div>
 
 <!-- Termina Lado derecho -->
 </div>
@@ -28,11 +106,11 @@ const sectionStyles = `landing-section md:min-h-screen bg-light-white w-screen t
 
 
   <!-- Mobile Layout -->
-<!--<div
+<div
   class="absolute inset-0 z-0 bg-no-repeat bg-cover bg-center pointer-events-none"
   style="background-image: url('/bg_home_mobile.png');"
   aria-hidden="true">
-</div>-->
+</div>
 
 <div class="lg:hidden flex flex-col items-center text-center px-6 pt-32 z-30 relative h-full">
 <div class="px-8 py-3 w-full max-w-[575px] h-12 flex items-center justify-center">
